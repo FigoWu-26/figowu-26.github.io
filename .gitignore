@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+__pycache__/
+# Local design studies
+demos.html
+refined-demos.html
+css/demos.css
+css/refined.css

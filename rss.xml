@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Figo Wu</title>
+<link>https://figowu-26.github.io/index.html</link>
+<description>Writing, investment research, AI experiments, and projects.</description>
+<item>
+<title>A Notebook That Stays Useful</title>
+<link>https://figowu-26.github.io/writing/notebook.html</link>
+<description>A short public page beats a pile of private drafts you never reopen.</description>
+</item><item>
+<title>Build the Small Version First</title>
+<link>https://figowu-26.github.io/writing/small-version.html</link>
+<description>Ship a narrow loop before you design the system around it.</description>
+</item><item>
+<title>What I Keep After a Project Ends</title>
+<link>https://figowu-26.github.io/writing/after-a-project.html</link>
+<description>The artifact is the code. The asset is what you can reuse without rereading it.</description>
+</item><item>
+<title>Choosing What Not to Automate</title>
+<link>https://figowu-26.github.io/writing/what-not-to-automate.html</link>
+<description>Some chores are the job. Automating them hides the work you still need to understand.</description>
+</item><item>
+<title>Names for Things I Keep Remaking</title>
+<link>https://figowu-26.github.io/writing/names.html</link>
+<description>If I rebuild it, it needs a name I will still recognize next year.</description>
+</item><item>
+<title>A Page Is a Place to Return To</title>
+<link>https://figowu-26.github.io/writing/a-page.html</link>
+<description>Treat the homepage as a door, not as a brochure.</description>
+</item><item>
+<title>Leave a Trail the Next Person Can Follow</title>
+<link>https://figowu-26.github.io/writing/leave-a-trail.html</link>
+<description>The next person is usually you, six months later, with worse context.</description>
+</item><item>
+<title>Finish One Loop Before Opening Another</title>
+<link>https://figowu-26.github.io/writing/one-loop.html</link>
+<description>Parallel projects feel productive until none of them have a result.</description>
+</item>
+</channel>
+</rss>
