@@ -1,0 +1,32 @@
+[
+  {
+    "key": "writing",
+    "title": "Writing",
+    "url": "/writing.html",
+    "empty": "No writing yet."
+  },
+  {
+    "key": "investment-research",
+    "title": "Investment Research",
+    "url": "/investment-research.html",
+    "empty": "Investment theses coming soon."
+  },
+  {
+    "key": "ai-lab",
+    "title": "AI Lab",
+    "url": "/ai-lab.html",
+    "empty": "AI experiments coming soon."
+  },
+  {
+    "key": "projects",
+    "title": "Projects",
+    "url": "/prototyping.html",
+    "empty": ""
+  },
+  {
+    "key": "readings",
+    "title": "Readings",
+    "url": "/readings.html",
+    "empty": "Interesting reads to save and return to."
+  }
+]

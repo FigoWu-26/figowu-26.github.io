@@ -1,0 +1,10 @@
+{% assign entries = site.posts | where: "section", include.section %}
+{% if include.all %}{% assign entries = site.posts %}{% endif %}
+{% if entries.size > 0 %}
+{% assign tags = entries | map: "tags" | join: "|||" | split: "|||" | uniq | sort %}
+<div class="archive tag-cloud"><a class="tag" data-tag="all" href="{{ page.url | relative_url }}">all</a>
+{% for tag in tags %}<a class="tag" data-tag="{{ tag | escape }}" href="{{ page.url | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
+<form class="tag-search" action="{{ '/search.html' | relative_url }}"><input type="search" name="q" placeholder="Search" aria-label="Search"></form></div>
+<ul class="writing-list">{% for post in entries %}<li class="cp-listing" data-tags="{{ post.tags | jsonify | escape }}"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{{ post.description | default: post.excerpt | strip_html | escape }}</li>{% endfor %}</ul>
+<p class="empty-note" hidden>Nothing under that tag yet.</p>
+{% endif %}

@@ -49,7 +49,9 @@
       });
       var shown = 0;
       listings.forEach(function (item) {
-        var tags = (item.dataset.tags || "").split(/\s+/);
+        var tags;
+        try { tags = JSON.parse(item.dataset.tags || "[]"); }
+        catch (e) { tags = (item.dataset.tags || "").split(/\s+/); }
         var match = current === "all" || tags.indexOf(current) !== -1;
         item.hidden = !match;
         if (match) shown += 1;
@@ -94,17 +96,25 @@
         searchRoot.innerHTML = '<p class="empty-note">No matches.</p>';
         return;
       }
-      searchRoot.innerHTML = hits
-        .map(function (item) {
-          return (
-            '<div class="cp-listing">' +
-            '<h4 class="cp-title"><a href="' + item.href + '">' + item.title + "</a></h4>" +
-            '<p class="cp-desc">' + item.desc + "</p>" +
-            '<p class="cp-date">' + (item.kind === "Prototype" ? "Prototype" : item.date + " · " + item.kind) + "</p>" +
-            "</div>"
-          );
-        })
-        .join("");
+      searchRoot.replaceChildren();
+      hits.forEach(function (item) {
+        var row = document.createElement("div");
+        row.className = "cp-listing";
+        var heading = document.createElement("h4");
+        heading.className = "cp-title";
+        var link = document.createElement("a");
+        link.href = item.href;
+        link.textContent = item.title;
+        heading.appendChild(link);
+        var desc = document.createElement("p");
+        desc.className = "cp-desc";
+        desc.textContent = item.desc;
+        var meta = document.createElement("p");
+        meta.className = "cp-date";
+        meta.textContent = item.kind === "Prototype" ? "Prototype" : item.date + " · " + item.kind;
+        row.append(heading, desc, meta);
+        searchRoot.appendChild(row);
+      });
     }
 
     var initial = new URLSearchParams(location.search).get("q") || "";

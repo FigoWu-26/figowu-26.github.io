@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Margin Notes",
+    "desc": "A reader that keeps a short aside next to the paragraph it belongs to.",
+    "date": "Prototype",
+    "href": "prototyping.html#margin-notes",
+    "kind": "Prototype",
+    "tags": "prototype"
+  },
+  {
+    "title": "Deck of Days",
+    "desc": "One card a day. The front is the date. The back is a single sentence.",
+    "date": "Prototype",
+    "href": "prototyping.html#deck",
+    "kind": "Prototype",
+    "tags": "prototype"
+  },
+  {
+    "title": "Link Garden",
+    "desc": "A personal index of pages worth rereading, with one line on why.",
+    "date": "Prototype",
+    "href": "prototyping.html#garden",
+    "kind": "Prototype",
+    "tags": "prototype"
+  },
+  {
+    "title": "Open Loop",
+    "desc": "A list that only allows one unfinished item. Closing it is the feature.",
+    "date": "Prototype",
+    "href": "prototyping.html#loop",
+    "kind": "Prototype",
+    "tags": "prototype"
+  },
+  {
+    "title": "Plain Slides",
+    "desc": "Talks written as a document first, then stepped through one heading at a time.",
+    "date": "Prototype",
+    "href": "prototyping.html#plain-slides",
+    "kind": "Prototype",
+    "tags": "prototype"
+  },
+  {
+    "title": "Trail",
+    "desc": "A commit note template with three prompts: where, what it refuses, what failed.",
+    "date": "Prototype",
+    "href": "prototyping.html#trail",
+    "kind": "Prototype",
+    "tags": "prototype"
+  }
+]

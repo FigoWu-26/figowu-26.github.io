@@ -8,3 +8,15 @@ demos.html
 refined-demos.html
 css/demos.css
 css/refined.css
+
+# Private Mac writing studio (never publish)
+studio/
+*.command
+
+# Jekyll build output and local dependencies
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/

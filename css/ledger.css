@@ -56,3 +56,9 @@ body > .theme-container > .container > article p { line-height:1.8; }
 .project { padding: 15px 25px; margin: 14px 0; }
 .project h3 { margin: 0 0 4px; }
 .project p:last-child { margin-bottom: 0; }
+
+/* Markdown media follows the article column at every screen size. */
+.post-content img, .post-content video { max-width:100%; height:auto; border-radius:4px; }
+.post-content pre { overflow-x:auto; }
+.post-content table { display:block; overflow-x:auto; border-collapse:collapse; }
+.post-content th, .post-content td { border:1px solid var(--c-line); padding:8px 12px; }

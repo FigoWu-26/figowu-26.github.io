@@ -1,0 +1,31 @@
+title: Figo Wu
+description: A public notebook of writing, investment research, experiments, projects, and readings.
+url: https://figowu-26.github.io
+baseurl: ""
+timezone: Asia/Hong_Kong
+markdown: kramdown
+permalink: /posts/:title.html
+future: false
+strict_front_matter: true
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      section: writing
+exclude:
+  - studio
+  - wordpress
+  - scripts
+  - tests
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - demos.html
+  - refined-demos.html
+  - css/demos.css
+  - css/refined.css
+  - Figo Studio.command
+  - Connect GitHub.command

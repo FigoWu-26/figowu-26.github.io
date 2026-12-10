@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign section = site.data.sections | where: "key", page.section | first %}
+<article class="post-content">
+<h1>{{ page.title | escape }}</h1>
+{% if page.description %}<p class="cp-desc">{{ page.description | escape }}</p>{% endif %}
+<p class="cp-date">{{ page.date | date: "%d %b %Y" }} · {% assign words = content | number_of_words %}{{ words | plus: 199 | divided_by: 200 }} min read
+{% for tag in page.tags %}<a class="tag" href="{{ section.url | relative_url }}?tag={{ tag | url_encode }}">{{ tag | escape }}</a> {% endfor %}</p>
+{{ content }}
+<nav class="PageNavigation"><a href="{{ section.url | relative_url }}">← {{ section.title }}</a></nav>
+</article>
